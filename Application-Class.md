@@ -1,6 +1,6 @@
 **Namespace:** `OAuth.Models`
 
-**Inherits:** `OAuth.Models.EntityBase`
+**Inherits:** [`OAuth.Models.EntityBase`](https://github.com/TobyMeehan/OAuthConnector/wiki/EntityBase-Class)
 
 > Class representing an OAuth application.
 
@@ -18,7 +18,7 @@ public string Name { get; private set; }
 
 ## Methods
 
-- ### GetScoreboardAsync() (`Task<Scoreboard>`)
+- ### GetScoreboardAsync() ([`Task<Scoreboard>`](https://github.com/TobyMeehan/OAuthConnector/wiki/Scoreboard-Class))
 > Gets the scoreboard for the application.
 ```cs
 public async Task<Scoreboard> GetScoreboardAsync()
