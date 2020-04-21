@@ -1,13 +1,13 @@
 **Namespace:** `OAuth.Models`
 
-**Inherits:** `OAuth.Models.EntityBase`
+**Inherits:** [`OAuth.Models.EntityBase`](https://github.com/TobyMeehan/OAuthConnector/wiki/EntityBase-Class)
 
 > Class representing a simple user.
 ```cs
 public class User : EntityBase
 ```
 
-The `User` class acts as a base class for the two implementations of a user; `AuthenticatedUser`, and `FullUser`. 
+The `User` class acts as a base class for the two implementations of a user; [`AuthenticatedUser`](https://github.com/TobyMeehan/OAuthConnector/wiki/AuthenticatedUser-Class), and [`FullUser`](https://github.com/TobyMeehan/OAuthConnector/wiki/FullUser-Class). 
 
 ## Properties
 
@@ -25,13 +25,13 @@ public string Username { get; protected set; }
 public virtual async Task<bool> TrySendTransactionAsync(string description, int amount)
 ```
 
-- ### GetDownloadsAsync() (`Task<IReadOnlyList<Download>>`)
+- ### GetDownloadsAsync() ([`Task<IReadOnlyList<Download>>`](https://github.com/TobyMeehan/OAuthConnector/wiki/Download-Class))
 > Gets every download created by the user.
 ```cs
 public async Task<IReadOnlyList<Download>> GetDownloadsAsync()
 ```
 
-- ### GetDownloadAsync(string) (`Task<Download>`)
+- ### GetDownloadAsync(string) ([`Task<Download>`](https://github.com/TobyMeehan/OAuthConnector/wiki/Download-Class))
 > Gets the download with the specified ID, provided the user is an author.
 ```cs
 public async Task<Download> GetDownloadAsync(string id)
