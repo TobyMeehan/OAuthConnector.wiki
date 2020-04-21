@@ -7,13 +7,13 @@ public class OAuthClient
 ```
 
 ## Properties
-- ### Application (`Application`)
+- ### Application ([`Application`](https://github.com/TobyMeehan/OAuthConnector/wiki/Application-Class))
 > The current registered application.
 ```cs
 public Application Application { get; private set; }
 ```
 
-- ### User (`AuthenticatedUser`)
+- ### User ([`AuthenticatedUser`](https://github.com/TobyMeehan/OAuthConnector/wiki/AuthenticatedUser-Class))
 > The current authenticated user.
 ```cs
 public AuthenticatedUser User { get; }
@@ -42,10 +42,10 @@ public async Task SignInAsync(string clientId, string redirectUri, string secret
 public void SignOut()
 ```
 
-- ### GetSignedInUserAsync() (`Task<FullUser>`)
+- ### GetSignedInUserAsync() ([`Task<FullUser>`](https://github.com/TobyMeehan/OAuthConnector/wiki/FullUser-Class))
 > Gets the full information on the current signed in user.
 ```cs
 public async Task<FullUser> GetSignedInUserAsync()
 ```
 
-Where the `OAuthClient.User` property can be used to access basic user information (ID and username), this method supplies a `FullUser` object, which contains the user's balance, roles and transaction history.
+Where the `OAuthClient.User` property can be used to access basic user information (ID and username), this method supplies a [`FullUser`](https://github.com/TobyMeehan/OAuthConnector/wiki/FullUser-Class) object, which contains the user's balance, roles and transaction history.
