@@ -1,6 +1,6 @@
 **Namespace:** `OAuth.Models`
 
-**Inherits:** `OAuth.Models.EntityBase`
+**Inherits:** [`OAuth.Models.EntityBase`](https://github.com/TobyMeehan/OAuthConnector/wiki/EntityBase-Class)
 
 > Class representing a transaction.
 
