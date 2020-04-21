@@ -1,10 +1,14 @@
 **Namespace:** `OAuth.Models`
 
-**Inherits:** `OAuth.Models.User`
+**Inherits:** [`OAuth.Models.User`](https://github.com/TobyMeehan/OAuthConnector/wiki/User-Class)
 
 > Class representing a user that can be authenticated.
 
-`AuthenticatedUser` is an implementation of `User` with an attached authentication context.
+```cs
+public class AuthenticatedUser : User
+```
+
+`AuthenticatedUser` is an implementation of [`User`](https://github.com/TobyMeehan/OAuthConnector/wiki/User-Class) with an attached authentication context.
 
 ## Properties
 
