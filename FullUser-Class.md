@@ -1,6 +1,6 @@
 **Namespace:** `OAuth.Models`
 
-**Inherits:** `OAuth.Models.User`
+**Inherits:** [`OAuth.Models.User`](https://github.com/TobyMeehan/OAuthConnector/wiki/User-Class)
 
 > Class representing a full user; with roles, transactions and balance.
 
@@ -10,13 +10,13 @@ public class FullUser : User
 
 ## Properties
 
-- ### Roles (`IReadOnlyList<Role>`)
+- ### Roles ([`IReadOnlyList<Role>`](https://github.com/TobyMeehan/OAuthConnector/wiki/Role-Class))
 > The user's roles.
 ```cs
 public IReadOnlyList<Role> Roles { get; }
 ```
 
-- ### Transactions (`IReadOnlyList<Transaction>`)
+- ### Transactions ([`IReadOnlyList<Transaction>`](https://github.com/TobyMeehan/OAuthConnector/wiki/Transaction-Class))
 > The user's transactions.
 ```cs
 public IReadOnlyList<Transaction> Transactions { get; }
@@ -36,4 +36,4 @@ public int Balance { get; private set; }
 public override async Task<bool> TrySendTransactionAsync(string description, int amount)
 ```
 
-This method overrides the default one provided by `User`, because `FullUser` defines `Balance`, which will be affected by a successful transaction. If this method is called on a `FullUser` instance, the balance will be automatically adjusted by the amount specified.
+This method overrides the default one provided by [`User`](https://github.com/TobyMeehan/OAuthConnector/wiki/User-Class), because `FullUser` defines `Balance`, which will be affected by a successful transaction. If this method is called on a `FullUser` instance, the balance will be automatically adjusted by the amount specified.
