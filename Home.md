@@ -26,7 +26,7 @@ The library is available as a NuGet package, and this is the recommended way to 
 Alternatively, every release I attach the binary and XML documentation files. If NuGet explodes or something, you can install this way.
 
 ## Usage
-The functionality of the library is available from the `OAuthClient` class. From here, you can access everything you need to use the API. An instance of this class needs to be available across the whole of your application, otherwise authentication information will be lost. If you are using dependency injection, for a native application use the equivalent of a singleton in your provider, or for a web application use a scoped. If you are not using DI, create a class with OAuthClient as a static property.
+The functionality of the library is available from the [`OAuthClient`](https://github.com/TobyMeehan/OAuthConnector/wiki/OAuthClient-Class) class. From here, you can access everything you need to use the API. An instance of this class needs to be available across the whole of your application, otherwise authentication information will be lost. If you are using dependency injection, for a native application use the equivalent of a singleton in your provider, or for a web application use a scoped. If you are not using DI, create a class with OAuthClient as a static property.
 
 ### Getting Authenticated
 This is covered in more detail on the OAuthClient page, but to sign in a user to the client, simply use the `SignInAsync` method. For native applications, this will complete the full OAuth flow for you; authenticate the user, get an authorization code and convert that into an access token. For server applications, it will complete the access token part, but not the authorisation.
@@ -34,11 +34,11 @@ This is covered in more detail on the OAuthClient page, but to sign in a user to
 #### Native Applications
 ```cs
 string clientId = "your-client-id";
-int port = 5000 // This is the port if your registered Redirect URI was http://localhost:5000.
+int port = 5000; // This is the port if your registered Redirect URI was http://localhost:5000.
 
-await Foo.Client.SignInAsync(clientId, port);
+await Client.SignInAsync(clientId, port);
 
-if (Foo.Client.User.IsSignedIn)
+if (Client.User.IsSignedIn)
 {
     Console.WriteLine("Authenticated.");
 }
